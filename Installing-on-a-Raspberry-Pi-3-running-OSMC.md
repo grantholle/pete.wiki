@@ -61,6 +61,4 @@ After installation we can configure our settings and let Pete make our lives so 
 
 And **that's it**! No copy-paste bash scripts, no crons, just simple cli commands. You can check to see if the Pete daemon is running with `service pete status`. It should give you an `active (running)` status. Your TV watchlist is checked every hour, while your movie watchlist is checked every 13 minutes. You can also manually check your watchlists with `pete tv` or `pete movies`.
 
-If you need support, just open a [Github issue](https://github.com/grantholle/pete/issues/new). Be sure to include Pete's log file found at `~/.config/pete/pete.log`. You may also find other useful information on the [repo's](https://github.com/grantholle/pete) readme that I didn't discuss here. If you use Pete, let me know about your experience and how to improve it!
-
-Keep in mind the risks of downloading copyrighted material.
+If you need support, just open a [Github issue](https://github.com/grantholle/pete/issues/new). Be sure to include Pete's log file found at `~/.config/pete/pete.log`.

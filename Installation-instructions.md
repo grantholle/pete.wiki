@@ -26,6 +26,6 @@ pete --version
 pete i
 ```
 
-Answer all the questions about paths and qualities. There will be TMdb authentication step. First enter your key, then visit the website to authenticate the app you created. After it has been authenticated, continue the installation.
+Answer all the questions about paths, qualities and api keys. There will be TMdb authentication step. First enter your key, then visit the website to authenticate the app you created. After it has been authenticated, continue the installation.
 
 You can run the install command any time after the initial installation to change the settings of certain areas or all.
